@@ -24,5 +24,15 @@ Tools I use on a regular basis and find useful.
 
 [Etherpad](http://etherpad.org/) online editor with real-time collaboration.
 
+### Podcasts
+
+[Security Now](https://www.grc.com/securitynow.htm) The best security podcast in my opinion.
+
+[Linux Action News](http://www.jupiterbroadcasting.com/show/linux-action-news/) Great Linux podcast
+
+[Ask Noah Show](http://www.jupiterbroadcasting.com/show/asknoah/) The community centered show where you are the content!
+
+
+
 
 
