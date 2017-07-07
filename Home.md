@@ -8,4 +8,21 @@ Tools I use on a regular basis and find useful.
 
 [TopSekrit](https://topsekr.it) Share passwords, API's and any other confidential info securely.
 
+[Veracrypt](https://veracrypt.codeplex.com) a free disk encryption software
+
+[Cockpit](cockpit-project.org) You can monitor and administer several servers at the same time.
+
+[Etcher](https://etcher.io) Burn images to SD cards & USB drives, safely and easily.
+
+[Telegram](https://desktop.telegram.org/) Fast and secure desktop app, perfectly synced with your mobile phone.
+
+[Filezilla](https://filezilla-project.org/) the free FTP solution.
+
+[Protected Text](https://www.protectedtext.com/) Your notes. Encrypted.
+
+[Privacy Tools](https://privacytoolsio.github.io/privacytools.io/) provides knowledge and tools to protect your privacy against global mass surveillance.
+
+[Etherpad](http://etherpad.org/) online editor with real-time collaboration.
+
+
 
