@@ -30,7 +30,7 @@ Tools I use on a regular basis and find useful.
 
 [Nteract](https://nteract.io/) a desktop application that allows you to develop rich documents that contain prose, executable code (in almost any language!)
 
-[Noisl](https://www.noisli.com/) Improve focus and boost your productivity.
+[Noisli](https://www.noisli.com/) Improve focus and boost your productivity.
 
 ### Podcasts
 
