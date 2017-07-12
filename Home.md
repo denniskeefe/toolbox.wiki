@@ -24,6 +24,14 @@ Tools I use on a regular basis and find useful.
 
 [Etherpad](http://etherpad.org/) online editor with real-time collaboration.
 
+[Pencil Project](http://pencil.evolus.vn/) An open-source GUI prototyping tool that's available for ALL platforms.
+
+[Explain Shell](https://explainshell.com/) write down a command-line to see the help text that matches each argument
+
+[Nteract](https://nteract.io/) a desktop application that allows you to develop rich documents that contain prose, executable code (in almost any language!)
+
+[Noisl](https://www.noisli.com/) Improve focus and boost your productivity.
+
 ### Podcasts
 
 [Security Now](https://www.grc.com/securitynow.htm) The best security podcast in my opinion.
