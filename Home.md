@@ -34,7 +34,7 @@ Tools I use on a regular basis and find useful.
 
 [Reep.io](https://reep.io/) peer-to-peer in your browser
 
-[Boomerang](http://www.boomeranggmail.com/) Schedule an email to be sent later. Easy email reminders.
+[Boomerang](http://www.boomeranggmail.com/) for Gmail. Schedule an email to be sent later. Easy email reminders.
 
 
 
